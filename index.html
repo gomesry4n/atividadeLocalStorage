@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <div class="div-principal">
+      <div id="login-form">
+        <h1>Login</h1>
+        <input type="text" id="usuario" placeholder="Usuário" />
+        <input type="password" id="senha" placeholder="Senha" />
+        <button id="login-btn">Acessar</button>
+      </div>
+
+      <div id="msgBemVindo" class="hidden">
+        <header>
+          <h2 id="usuarioBemVindo"></h2>
+          <button id="logout-btn">Sair</button>
+        </header>
+
+        <div class="carrinho">
+          <input type="text" id="produto" placeholder="Nome do Produto" />
+          <input type="number" id="preco" placeholder="Preço" />
+          <button id="btnAdicionar">Adicionar</button>
+        </div>
+
+        <ul id="carrinho-lista"></ul>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
